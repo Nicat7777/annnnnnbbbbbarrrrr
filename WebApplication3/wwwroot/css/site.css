@@ -1,0 +1,98 @@
+﻿/* Anbar Sistemi Əsas Konteyner */
+.inventory-wrapper {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    max-width: 600px;
+    margin: 50px auto;
+    background: #fff;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    color: #777;
+}
+
+    .inventory-wrapper h2 {
+        text-align: center;
+        color: #888;
+        font-weight: 400;
+        margin-bottom: 30px;
+        letter-spacing: 1px;
+    }
+
+/* Form Elementləri */
+.inventory-form label {
+    display: block;
+    font-size: 13px;
+    color: #bbb;
+    margin-bottom: 6px;
+    margin-top: 15px;
+}
+
+.inventory-input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #eee;
+    border-radius: 6px;
+    outline: none;
+    transition: border 0.3s;
+    color: #555;
+}
+
+    .inventory-input:focus {
+        border-color: #8fa7d3;
+    }
+
+/* Düymə Stilləri */
+.btn-base {
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    color: white;
+}
+
+.btn-add-main {
+    background-color: #82b18a;
+    width: 100%;
+    margin-top: 20px;
+    padding: 14px;
+}
+
+.btn-sell-action {
+    background-color: #8fa7d3;
+    margin-right: 8px;
+}
+
+.btn-delete-action {
+    background-color: #e57373;
+}
+
+.btn-base:hover {
+    opacity: 0.85;
+    transform: translateY(-1px);
+}
+
+/* Cədvəl Stilləri */
+.inventory-table {
+    width: 100%;
+    margin-top: 40px;
+    border-collapse: collapse;
+}
+
+    .inventory-table th {
+        text-align: left;
+        color: #ccc;
+        font-weight: 500;
+        padding-bottom: 15px;
+        border-bottom: 2px solid #f9f9f9;
+    }
+
+    .inventory-table td {
+        padding: 18px 0;
+        border-bottom: 1px solid #fcfcfc;
+    }
+
+.flex-actions {
+    display: flex;
+}

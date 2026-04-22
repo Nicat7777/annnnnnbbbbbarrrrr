@@ -1,0 +1,44 @@
+﻿@model List<WebApplication3.Controllers.ProductData>
+
+<div class="inventory-wrapper">
+    <h2>Anbar Sistemi</h2>
+
+    <form asp-action="AddProduct" method="post" class="inventory-form">
+        <label>Məhsul Adı</label>
+        <input type="text" name="productName" class="inventory-input" placeholder="Məhsulun adını yazın..." required />
+
+        <label>Sayı</label>
+        <input type="number" name="quantity" class="inventory-input" value="0" />
+
+        <button type="submit" class="btn-base btn-add-main">Əlavə et</button>
+    </form>
+
+    <table class="inventory-table">
+        <thead>
+            <tr>
+                <th>Məhsul</th>
+                <th>Sayı</th>
+                <th>Əməliyyat</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.Name</td>
+                    <td>@item.Quantity</td>
+                    <td>
+                        <div class="flex-actions">
+                            <form asp-action="SellProduct" asp-route-id="@item.Id" method="post">
+                                <button type="submit" class="btn-base btn-sell-action">Satış et</button>
+                            </form>
+                            <form asp-action="DeleteProduct" asp-route-id="@item.Id" method="post">
+                                <button type="submit" class="btn-base btn-delete-action">Sil</button>
+                            </form>
+                        </div>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
